@@ -4,7 +4,7 @@ JenVid is an AI image, video and lip sync studio with a developer API and an MCP
 
 ## Connect
 
-Endpoint: https://jenvid.com/mcp (Streamable HTTP). No API key needed for the anonymous handshake; generation calls use your JenVid account credits. Tools include image generation, video generation (Seedance, Kling, Wan and more), lip sync, and task status.
+Endpoint: https://jenvid.com/mcp (Streamable HTTP). Requests use an API key: `Authorization: Bearer $JENVID_API_KEY`; generation calls use your JenVid account credits. The 6 MCP tools are `list_models`, `get_model`, `generate`, `get_task`, `cancel_task`, and `get_balance`. See https://jenvid.com/docs/mcp for details.
 
 ## Links
 
