@@ -1,13 +1,24 @@
 # JenVid MCP Server
 
-JenVid is an AI image, video and lip sync studio with a developer API and an MCP server. Prepaid credits, no subscription — the exact price is shown before every generation and failed generations are automatically refunded.
+Hosted MCP (Model Context Protocol) server for [JenVid](https://jenvid.com), the AI image, video and lip sync studio with a developer API. Generate AI videos and images with Seedance, Kling, Wan, Nano Banana and more from Claude, Codex, Cursor or any MCP client. Prepaid credits, no subscription — the exact price is shown before every generation and failed generations are automatically refunded.
+
+## Endpoint
+- URL: `https://jenvid.com/mcp`
+- Transport: Streamable HTTP (hosted, remote — nothing to install)
+- Auth: Bearer API key header (your JenVid API key)
+- Docs: https://jenvid.com/docs/mcp
+- Official MCP Registry: `io.github.apiclawbiz/jenvid`
+
+## Tools
+`list_models` · `get_model` · `generate` · `get_task` · `cancel_task` · `get_balance`
 
 ## Connect
-
-Endpoint: https://jenvid.com/mcp (Streamable HTTP). Requests use an API key: `Authorization: Bearer $JENVID_API_KEY`; generation calls use your JenVid account credits. The 6 MCP tools are `list_models`, `get_model`, `generate`, `get_task`, `cancel_task`, and `get_balance`. See https://jenvid.com/docs/mcp for details.
+Claude Code: `claude mcp add --transport http jenvid https://jenvid.com/mcp --header "Authorization: Bearer YOUR_JENVID_API_KEY"`
+Cursor / Claude Desktop / VS Code: add an mcpServers entry named jenvid with url https://jenvid.com/mcp and an Authorization Bearer header with your JenVid API key.
 
 ## Links
-
 - Website: https://jenvid.com
-- API docs: https://jenvid.com/openapi.yaml
-- MCP endpoint: https://jenvid.com/mcp
+- MCP docs: https://jenvid.com/docs/mcp
+- MCPHub: https://www.mcphub.app/registry/apiclawbiz/jenvid-mcp
+- Glama: https://glama.ai/mcp/connectors/com.jenvid/jen-vid
+- Sister product: [APIClaw](https://apiclaw.biz) flat-rate LLM gateway, MCP at https://apiclaw.biz/mcp
