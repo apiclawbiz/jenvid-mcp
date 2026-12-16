@@ -4,7 +4,7 @@
 
 Registries: [Official Registry `io.github.apiclawbiz/jenvid`](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.apiclawbiz%2Fjenvid) · [MCPHub](https://www.mcphub.app/registry/apiclawbiz/jenvid-mcp) · [Glama](https://glama.ai/mcp/connectors/com.jenvid/jen-vid)
 
-Hosted MCP (Model Context Protocol) server for [JenVid](https://jenvid.com), the AI image, video and lip sync studio with a developer API. Generate AI videos and images with Seedance, Kling, Wan, Nano Banana and more from Claude, Codex, Cursor or any MCP client. Prepaid credits, no subscription — the exact price is shown before every generation and failed generations are automatically refunded.
+Hosted MCP (Model Context Protocol) server for [JenVid](https://jenvid.com), the AI image, video and lip sync studio with a developer API. Generate AI videos and images with Seedance 2.5, Seedance 2, HappyWan, Wan 3 and Kling from Claude, Codex, Cursor or any MCP client. Prepaid credits, no subscription and no free trial — starter $5 = 50 credits, per-generation fixed pricing, exact price shown before every generation and failed generations are automatically refunded.
 
 ## Endpoint
 - URL: `https://jenvid.com/mcp`
