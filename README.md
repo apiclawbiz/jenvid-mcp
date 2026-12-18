@@ -4,11 +4,10 @@
 
 Registries: [Official Registry `io.github.apiclawbiz/jenvid`](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.apiclawbiz%2Fjenvid) · [MCPHub](https://www.mcphub.app/registry/apiclawbiz/jenvid-mcp) · [Glama](https://glama.ai/mcp/connectors/com.jenvid/jen-vid)
 
-Hosted MCP (Model Context Protocol) server for [JenVid](https://jenvid.com), the AI image, video and lip sync studio with a developer API. Generate AI videos and images with HappyWan, Seedance 2.5, Seedance 2, Grok v1.5, Wan 3, Kling, NanoBanana 3, GPT 2.6 Image, Gemini 3 Pro Image, Seedream 5.5 and Kling v4 Image from Claude, Codex, Cursor or any MCP client.
+Hosted MCP (Model Context Protocol) server for [JenVid](https://jenvid.com), the AI image, video and lip sync studio with a developer API. Generate AI videos and images with HappyWan, Seedance 2.5, Grok v1.5, Wan 3, Kling Video V4, NanoBanana 3, GPT 2.6 Image and Seedream 5.5 from Claude, Codex, Cursor or any MCP client.
 
 ## Pricing
-
-- No free trial — starter $5 = 50 credits ($0.10/credit), enough for 600+ images / 30+ videos
+- No free trial — starter $5 = 50 credits ($0.10/credit), up to 625 images / 71 videos
 - Per-generation fixed price, exact price shown before every generation
 - Prepaid credits, no subscription
 - Credits valid 30 days
