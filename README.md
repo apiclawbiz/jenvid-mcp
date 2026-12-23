@@ -7,7 +7,7 @@ Registries: [Official Registry `io.github.apiclawbiz/jenvid`](https://registry.m
 Hosted MCP (Model Context Protocol) server for [JenVid](https://jenvid.com), the AI image, video and lip sync studio with a developer API. Generate AI videos and images with HappyWan, Seedance 2.5, Grok v1.5, Wan 3, Kling Video V4, NanoBanana 3, GPT 2.6 Image and Seedream 5.5 from Claude, Codex, Cursor or any MCP client.
 
 ## Pricing
-- No free trial — starter $5 = 50 credits ($0.10/credit), up to 625 images / 50 videos
+- No free trial — starter $5 = 50 credits ($0.10/credit), up to 625 images / 83 videos
 - Per-generation fixed price, exact price shown before every generation
 - Prepaid credits, no subscription
 - Credits valid 30 days
