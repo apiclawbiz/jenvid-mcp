@@ -1,0 +1,21 @@
+{
+  "name": "jenvid",
+  "version": "1.0.0",
+  "description": "Generate AI images, video and lip sync from Gemini CLI.",
+  "mcpServers": {
+    "jenvid": {
+      "httpUrl": "https://jenvid.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${JENVID_API_KEY}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "JenVid API Key",
+      "description": "Your JenVid API key from jenvid.com",
+      "envVar": "JENVID_API_KEY",
+      "sensitive": true
+    }
+  ]
+}
