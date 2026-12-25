@@ -1,0 +1,16 @@
+{
+  "name": "jenvid",
+  "displayName": "JenVid",
+  "description": "AI image, video and lip-sync generation via MCP. List models, generate, poll tasks.",
+  "version": "1.0.0",
+  "logo": "logo.png",
+  "suggestedPrompts": [
+    "Generate a product video",
+    "List video models",
+    "Check credit balance"
+  ],
+  "author": {
+    "name": "JenVid",
+    "url": "https://jenvid.com"
+  }
+}
