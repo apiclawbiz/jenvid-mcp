@@ -33,3 +33,10 @@ Cursor / Claude Desktop / VS Code: add an mcpServers entry named jenvid with url
 - MCPHub: https://www.mcphub.app/registry/apiclawbiz/jenvid-mcp
 - Glama: https://glama.ai/mcp/connectors/com.jenvid/jen-vid
 - Sister product: [APIClaw](https://apiclaw.biz) flat-rate LLM gateway, MCP at https://apiclaw.biz/mcp
+
+## Antigravity
+Install: `agy plugin install https://github.com/apiclawbiz/jenvid-mcp`
+
+Then replace `YOUR_JENVID_API_KEY` in `mcp_config.json` with your JenVid API key.
+
+
